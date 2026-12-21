@@ -1,0 +1,5 @@
+shooter.apk
+version: 1.0.2 (versionCode 3)
+built: 2026-12-21 08:24 EET
+package: com.yaseinkhaled.shooter
+sha256-file-md5: 48845f143206fe032965b77423d9a05b
